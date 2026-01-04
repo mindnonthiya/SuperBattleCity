@@ -1,0 +1,436 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6276D20C-23CD-4E9C-96A0-E6C24141F322}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SuperBattleCity</RootNamespace>
+    <AssemblyName>SuperBattleCity</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BattleFiled.cs" />
+    <Compile Include="HeadQuarter.cs" />
+    <Compile Include="ScoreData.cs" />
+    <Compile Include="SoundBoard.cs" />
+    <Compile Include="Stage3\EnemyTank_Stage3.cs" />
+    <Compile Include="Stage3\Freeze_Stage3.cs" />
+    <Compile Include="Stage3\GameController_Stage3.cs" />
+    <Compile Include="Stage3\Grenade_Stage3.cs" />
+    <Compile Include="Stage3\HQShield_Stage3.cs" />
+    <Compile Include="Stage3\PlayerTank_Stage3.cs" />
+    <Compile Include="Stage2\EnemyTank_Stage2.cs" />
+    <Compile Include="Stage2\Freeze_Stage2.cs" />
+    <Compile Include="Stage2\GameController_Stage2.cs" />
+    <Compile Include="Stage2\Grenade_Stage2.cs" />
+    <Compile Include="Stage2\HQShield_Stage2.cs" />
+    <Compile Include="Stage2\PlayerTank_Stage2.cs" />
+    <Compile Include="Stage1\EnemyTank_Stage1.cs" />
+    <Compile Include="Stage1\Freeze_Stage1.cs" />
+    <Compile Include="Stage1\GameController_Stage1.cs" />
+    <Compile Include="Stage1\Grenade_Stage1.cs" />
+    <Compile Include="Stage1\HQShield_Stage1.cs" />
+    <Compile Include="Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Stage1\PlayerTank_Stage1.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Score.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Score.Designer.cs">
+      <DependentUpon>Score.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Stage1\Stage1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Stage1\Stage1.Designer.cs">
+      <DependentUpon>Stage1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Stage2\Stage2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Stage2\Stage2.Designer.cs">
+      <DependentUpon>Stage2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Stage3\Stage3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Stage3\Stage3.Designer.cs">
+      <DependentUpon>Stage3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Stage1\StarUpgrade_Stage1.cs" />
+    <Compile Include="Stage1\TankLifeUp_Stage1.cs" />
+    <Compile Include="Stage1\TankShield_Stage1.cs" />
+    <Compile Include="Stage1\TimeEC_Stage1.cs" />
+    <Compile Include="Stage2\StarUpgrade_Stage2.cs" />
+    <Compile Include="Stage2\TankLifeUp_Stage2.cs" />
+    <Compile Include="Stage2\TankShield_Stage2.cs" />
+    <Compile Include="Stage2\TimeEC_Stage2.cs" />
+    <Compile Include="Stage3\StarUpgrade_Stage3.cs" />
+    <Compile Include="Stage3\TankLifeUp_Stage3.cs" />
+    <Compile Include="Stage3\TankShield_Stage3.cs" />
+    <Compile Include="Stage3\TimeEC_Stage3.cs" />
+    <EmbeddedResource Include="Menu.resx">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Score.resx">
+      <DependentUpon>Score.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Stage1\Stage1.resx">
+      <DependentUpon>Stage1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Stage2\Stage2.resx">
+      <DependentUpon>Stage2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Stage3\Stage3.resx">
+      <DependentUpon>Stage3.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Battle_City_Powerup_Grenade.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Battle_City_Powerup_Helmet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Battle_City_Powerup_Shovel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Battle_City_Powerup_Star.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Battle_City_Powerup_Tank.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Battle_City_Powerup_Timer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Boom1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Boom2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Boom3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bullet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Armor_Tank_Bonus_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Armor_Tank_Bonus_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Armor_Tank_Gray_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Armor_Tank_Gray_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Armor_Tank_Green_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Armor_Tank_Green_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Armor_Tank_Yellow_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Armor_Tank_Yellow_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Basic_Tank_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Basic_Tank_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Basic_Tank_Bonus_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Basic_Tank_Bonus_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Counter-.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Fast_Tank_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Fast_Tank_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Fast_Tank_Bonus_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Fast_Tank_Bonus_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Power_Tank_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Power_Tank_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Power_Tank_Bonus_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Enemy_Power_Tank_Bonus_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Env_Brick_Wall.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Env_Brick_Wall.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Env_Ice.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Env_Steel_Wall.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Env_Tree.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Env_Water1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Env_Water1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Env_Water2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hit1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hit2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Phoenix.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Phoenix_Destroyed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Return.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Spawn3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Spawn4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Stage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Start.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_1_Shield1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_1_Shield2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_Shield1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_First_Tier_Shield2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Forth_Tier_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Forth_Tier_1_Shield1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Forth_Tier_1_Shield2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Fourth_Tier_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Fourth_Tier_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Fourth_Tier_Shield1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Fourth_Tier_Shield2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Life.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Second_Tier_1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Second_Tier_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Second_Tier_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Second_Tier_Shield1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Second_Tier_Shield2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Third_Tier_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Third_Tier_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Third_Tier_Shield1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Third_Tier_Shield2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Thrid_Tier_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tank_Thrid_Tier_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bonus.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bullet.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bullet_ef.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BulletHit.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\enemyDie.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lose.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Menu.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\move.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PowerUp.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankShooted.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Win.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Start.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tom_D.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tom_L.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tom_R.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tom_U.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MyTankUp.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
